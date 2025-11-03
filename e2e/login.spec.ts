@@ -15,8 +15,8 @@ await page.locator('#password').fill(user.password)
 
 await page.locator('button[type="submit"]').click()
 
-const titulo = page.locator('h1')
-await expect(titulo).toContainText('Olá, Danilo!')
+const title = page.locator('h1')
+await expect(title).toContainText('Olá, Danilo!')
 
 
 })
